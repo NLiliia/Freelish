@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@theme {
+    --breakpoint-customS: 450px;
+    --breakpoint-2xl: 100rem;
+    --breakpoint-3xl: 120rem;
+}
+
+@layer base {
+  :root {
+    --background: 35 35% 92%;
+    --foreground: 240 80% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 80% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 80% 20%;
+
+    --primary: 240 100% 30%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 35 50% 88%;
+    --secondary-foreground: 240 80% 20%;
+
+    --muted: 35 30% 85%;
+    --muted-foreground: 240 20% 45%;
+
+    --accent: 25 100% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 35 25% 85%;
+    --input: 35 25% 85%;
+    --ring: 240 100% 30%;
+
+    --radius: 0.75rem;
+    
+    --blue-deep: 240 100% 25%;
+    --blue-royal: 240 100% 30%;
+    --beige-light: 35 35% 92%;
+    --beige-warm: 35 50% 88%;
+    --orange-bright: 25 100% 55%;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 240 100% 25%;
+    --foreground: 0 0% 100%;
+
+    --card: 240 90% 20%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 240 90% 20%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 0 0% 100%;
+    --primary-foreground: 240 100% 25%;
+
+    --secondary: 240 60% 35%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 240 60% 30%;
+    --muted-foreground: 240 20% 75%;
+
+    --accent: 25 100% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 60% 30%;
+    --input: 240 60% 30%;
+    --ring: 0 0% 100%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@keyframes bounce-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s ease-in-out infinite;
+}
